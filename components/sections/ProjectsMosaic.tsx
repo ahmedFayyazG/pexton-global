@@ -7,31 +7,31 @@ const items = [
     size: "big",
     img: "/images/project-1.jpg",
     tag: "Commercial Tower",
-    title: "Exchange District HQ, Manchester",
+    title: "Flagship Corporate Headquarters",
   },
   {
     size: "small",
     img: "/images/project-2.jpg",
     tag: "Industrial",
-    title: "North Logistics Hub, Liverpool",
+    title: "Regional Logistics Hub",
   },
   {
     size: "small",
     img: "/images/project-3.jpg",
     tag: "Commercial",
-    title: "City Gate Offices, Birmingham",
+    title: "City Center Office Campus",
   },
   {
     size: "small",
     img: "/images/project-4.jpg",
     tag: "Retail",
-    title: "Harbour Retail Park, Leeds",
+    title: "Metropolitan Retail Park",
   },
   {
     size: "small",
     img: "/images/project-5.jpg",
     tag: "Mixed-Use",
-    title: "Riverside Exchange, Sheffield",
+    title: "Waterfront Mixed-Use District",
   },
 ];
 

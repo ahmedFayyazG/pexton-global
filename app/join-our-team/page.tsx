@@ -1,6 +1,7 @@
 import Header from "@/components/header/Header";
 import Footer from "@/components/sections/Footer";
 import SectionTitleCard from "@/components/ui/SectionTitleCard";
+import Image from "next/image";
 
 const jobs = [
   {
@@ -29,10 +30,32 @@ export default function JoinOurTeamPage() {
       <Header />
 
       <section className="pt-[120px] pb-16 bg-white">
-        <SectionTitleCard
-          title="Join Our Team"
-          subtitle="Watan Builders hires experienced professionals to deliver large-scale commercial and infrastructure projects."
-        />
+        <div className="mx-auto max-w-7xl px-10">
+          <div className="relative overflow-hidden border-2 border-black/70 shadow-mg-card bg-black">
+            <div className="absolute inset-0">
+              <Image
+                src="/images/project-5.jpg"
+                alt="Join Watan Builders"
+                fill
+                className="object-cover"
+                priority
+              />
+              <div className="absolute inset-0 bg-black/55" />
+            </div>
+            <div className="relative z-10 px-10 py-16 text-white">
+              <div className="text-[11px] tracking-[0.2em] uppercase text-white/70">
+                Careers
+              </div>
+              <h1 className="mt-3 text-4xl md:text-5xl font-semibold">
+                Join Our Team
+              </h1>
+              <p className="mt-4 text-sm md:text-base text-white/80 max-w-2xl">
+                We hire experienced leaders to deliver large-scale commercial and
+                infrastructure projects with disciplined program controls.
+              </p>
+            </div>
+          </div>
+        </div>
       </section>
 
       <section className="pb-20">
@@ -40,7 +63,7 @@ export default function JoinOurTeamPage() {
           {jobs.map((job) => (
             <div
               key={job.title}
-              className="border-2 border-black/70 bg-white shadow-mg-card p-6"
+              className="border-2 border-black/70 bg-white shadow-mg-card p-6 transition hover:-translate-y-1 hover:shadow-[0_12px_30px_rgba(0,0,0,0.15)]"
             >
               <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
                 <div className="text-lg font-semibold text-black">
@@ -56,6 +79,30 @@ export default function JoinOurTeamPage() {
               <div className="mt-3 text-sm text-black/60">
                 {job.requirements}
               </div>
+              <div className="mt-4 text-xs text-mg-blue font-semibold tracking-[0.18em] uppercase">
+                Apply Now →
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="pb-20">
+        <SectionTitleCard
+          title="Why Work Here"
+          subtitle="Join a high-performing team delivering landmark commercial projects."
+        />
+        <div className="mx-auto max-w-6xl px-10 mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+          {[
+            "Competitive compensation and performance bonuses",
+            "Professional development and chartership support",
+            "High-impact projects with strong safety culture",
+          ].map((item) => (
+            <div
+              key={item}
+              className="border-2 border-black/70 bg-white shadow-mg-card p-6 text-sm text-black/70"
+            >
+              {item}
             </div>
           ))}
         </div>
