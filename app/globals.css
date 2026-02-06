@@ -2,25 +2,28 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #111111;
 }
 
 @theme inline {
+  --font-sans: var(--font-poppins);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-mg-blue: #cc0f1a;
+  --color-mg-blue-2: #8f0a12;
+  --color-mg-deep: #111111;
+  --color-mg-footer: #111111;
+  --shadow-mg-card: 0 0 0 1px rgba(0, 0, 0, 0.15);
+  --background-image-mg-strip: linear-gradient(90deg, #8f0a12 0%, #cc0f1a 100%);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  height: 100%;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
 }
