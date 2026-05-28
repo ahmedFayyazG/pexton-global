@@ -1,14 +1,17 @@
 import Image from "next/image";
 import Button from "@/components/ui/Button";
 
+const heroBg = "/images/hero-unsplash.jpg";
+
 export default function Hero() {
   return (
     <section id="top" className="relative min-h-[760px] pt-[100px]">
       <Image
-        src="/images/heroback.jpg"
-        alt="Watan Builders hero background"
+        src={heroBg}
+        alt="Pexton Global hero background"
         fill
         priority
+        sizes="100vw"
         className="object-cover"
       />
       <div className="absolute inset-0 bg-black/35" />
@@ -27,13 +30,13 @@ export default function Hero() {
       <div className="relative z-10 px-10 lg:px-16">
         <div className="max-w-3xl pt-32">
           <div className="text-white/80 text-[11px] tracking-[0.18em] uppercase">
-            — COMMERCIAL, INDUSTRIAL, & INFRASTRUCTURE
+            — COMMERCIAL, DOMESTIC, & FINISHING WORKS
           </div>
           <h1 className="mt-4 text-white text-6xl font-thin leading-[1.05]">
-            Watan Builders
+            Pexton Global
           </h1>
           <p className="mt-3 text-white/90 text-sm">
-            Large-Scale Commercial Construction Partner Across The UK
+            Construction, completion, and finishing services across the UK
           </p>
 
           <div className="mt-7 flex flex-wrap gap-4">

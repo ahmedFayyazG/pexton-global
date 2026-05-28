@@ -1,28 +1,21 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { Poppins } from "next/font/google";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
-  variable: "--font-poppins",
-});
 
 export const metadata: Metadata = {
-  title: "Watan Builders | Commercial Construction & Infrastructure",
+  title: "Pexton Global Limited | Construction & Building Services",
   description:
-    "Large-scale commercial construction company delivering offices, industrial facilities, retail developments, and infrastructure projects across the UK.",
+    "Pexton Global Limited provides construction of commercial and domestic buildings, plus building completion and finishing services across the UK.",
   openGraph: {
-    title: "Watan Builders",
+    title: "Pexton Global Limited",
     description:
-      "Commercial construction, industrial facilities, and infrastructure delivery across the UK.",
+      "Construction of commercial and domestic buildings, plus building completion and finishing services across the UK.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Watan Builders",
+    title: "Pexton Global Limited",
     description:
-      "Commercial construction, industrial facilities, and infrastructure delivery across the UK.",
+      "Construction of commercial and domestic buildings, plus building completion and finishing services across the UK.",
   },
 };
 
@@ -30,7 +23,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={poppins.variable}>
+    <html lang="en">
       <body className="font-sans bg-white text-black">{children}</body>
     </html>
   );

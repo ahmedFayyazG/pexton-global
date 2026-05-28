@@ -56,11 +56,11 @@ export default function Header() {
         <div className="h-full px-8 flex items-center justify-between">
           <div className="flex items-center">
             <Image
-              src="/images/mainlogo2.png"
-              alt="Watan Builders logo"
-              width={100}
-              height={180}
-              className="h-[180px] w-auto"
+              src="/images/prexton.png"
+              alt="Pexton Global logo"
+              width={50}
+              height={90}
+              className="h-[90px] w-auto"
               priority
             />
           </div>

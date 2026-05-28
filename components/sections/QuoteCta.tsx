@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Button from "@/components/ui/Button";
 import { useMemo, useState } from "react";
+import { siteImages } from "@/lib/siteImages";
 
 export default function QuoteCta() {
   const [sqm, setSqm] = useState<number>(0);
@@ -15,7 +16,14 @@ export default function QuoteCta() {
   return (
     <section className="relative">
       <div className="relative h-[560px]">
-        <Image src="/images/quote-bg.jpg" alt="Quote background" fill className="object-cover" />
+        <Image
+          src={siteImages.quote}
+          alt="Quote background"
+          fill
+          sizes="100vw"
+          unoptimized
+          className="object-cover"
+        />
         <div className="absolute inset-0 bg-mg-deep/75" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-10 h-full flex items-center">
@@ -30,10 +38,10 @@ export default function QuoteCta() {
               </p>
               <p className="mt-4 text-sm text-white/80">
                 From headquarters and retail campuses to industrial facilities,
-                Watan Builders delivers with precision and scale.
+                Pexton Global delivers with precision and care.
               </p>
               <div className="mt-6 text-[11px] tracking-[0.18em] text-white/70 uppercase">
-                — LET'S MAKE IT HAPPEN.
+                — LET&apos;S MAKE IT HAPPEN.
               </div>
 
               <div className="mt-8 flex flex-wrap gap-4">

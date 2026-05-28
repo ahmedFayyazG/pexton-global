@@ -4,6 +4,7 @@ import ContactSplit from "@/components/sections/ContactSplit";
 import SectionTitleCard from "@/components/ui/SectionTitleCard";
 import Image from "next/image";
 import Button from "@/components/ui/Button";
+import { siteImages } from "@/lib/siteImages";
 
 export default function ContactPage() {
   return (
@@ -15,11 +16,13 @@ export default function ContactPage() {
           <div className="relative overflow-hidden rounded-3xl border border-black/10 shadow-[0_18px_50px_rgba(0,0,0,0.25)] bg-black">
             <div className="absolute inset-0">
               <Image
-                src="/images/contact-bg.jpg"
-                alt="Contact Watan Builders"
+                src={siteImages.contact}
+                alt="Contact Pexton Global"
                 fill
                 className="object-cover"
                 priority
+                sizes="100vw"
+                unoptimized
               />
               <div className="absolute inset-0 bg-black/55" />
             </div>
@@ -28,11 +31,11 @@ export default function ContactPage() {
                 Let’s Build
               </div>
               <h1 className="mt-3 text-4xl md:text-5xl font-semibold">
-                Contact Watan Builders
+                Contact Pexton Global
               </h1>
               <p className="mt-4 text-sm md:text-base text-white/80 max-w-2xl">
-                Discuss commercial procurement routes, design-build delivery,
-                and project timelines with our preconstruction team.
+                Discuss your project scope, timelines, and finishing
+                requirements with our team.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
                 <Button>Schedule a Call</Button>
@@ -54,41 +57,47 @@ export default function ContactPage() {
               Client Support
             </div>
             <h2 className="mt-3 text-3xl md:text-4xl font-semibold">
-              Dedicated Commercial Response Team
+              Responsive Project Support
             </h2>
             <p className="mt-4 text-sm text-black/70 leading-6">
-              Our commercial response team supports procurement, technical
-              queries, and program scheduling with rapid turnaround and clear
-              documentation.
+              We support enquiries, site coordination, and delivery planning
+              with clear communication from start to finish.
             </p>
             <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm text-black/70">
               <div className="rounded-2xl border border-black/10 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.12)] p-4">
-                <div className="text-lg font-semibold text-black">24h</div>
-                <div>Initial Response</div>
+                <div className="text-lg font-semibold text-black">Clear</div>
+                <div>Quotations</div>
               </div>
               <div className="rounded-2xl border border-black/10 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.12)] p-4">
-                <div className="text-lg font-semibold text-black">30+</div>
-                <div>Precon Specialists</div>
+                <div className="text-lg font-semibold text-black">Safe</div>
+                <div>Work Practices</div>
               </div>
               <div className="rounded-2xl border border-black/10 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.12)] p-4">
-                <div className="text-lg font-semibold text-black">98%</div>
-                <div>Client Retention</div>
+                <div className="text-lg font-semibold text-black">On</div>
+                <div>Site Delivery</div>
               </div>
             </div>
           </div>
           <div className="lg:col-span-6">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {[
-                "/images/contact-bg.jpg",
-                "/images/project-2.jpg",
-                "/images/project-5.jpg",
-                "/images/service-4.jpg",
+                siteImages.contact,
+                siteImages.projects[1],
+                siteImages.projects[4],
+                siteImages.services[3],
               ].map((src) => (
                 <div
                   key={src}
                   className="relative h-48 rounded-2xl border border-black/10 shadow-[0_12px_30px_rgba(0,0,0,0.14)] overflow-hidden"
                 >
-                  <Image src={src} alt="Commercial support" fill className="object-cover" />
+                  <Image
+                    src={src}
+                    alt="Project support"
+                    fill
+                    sizes="(min-width: 640px) 50vw, 100vw"
+                    unoptimized
+                    className="object-cover"
+                  />
                 </div>
               ))}
             </div>
@@ -98,14 +107,14 @@ export default function ContactPage() {
 
       <section className="py-16 bg-white">
         <SectionTitleCard
-          title="Office Locations"
-          subtitle="Regional teams support projects across major UK commercial hubs."
+          title="Registered Office"
+          subtitle="Company details for PEXTON GLOBAL LIMITED."
         />
         <div className="mx-auto max-w-6xl px-10 mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
           {[
-            { city: "Manchester", detail: "HQ · Commercial Delivery" },
-            { city: "Birmingham", detail: "Midlands · Infrastructure" },
-            { city: "Leeds", detail: "North · Industrial & Logistics" },
+            { city: "Manchester", detail: "4 Moorton Park, Manchester, England, M19 2NH" },
+            { city: "Company No.", detail: "14748088 · Private limited company" },
+            { city: "Incorporated", detail: "22 March 2023 · Status: Active" },
           ].map((office) => (
             <div
               key={office.city}
@@ -116,7 +125,7 @@ export default function ContactPage() {
               </div>
               <div className="mt-2 text-sm text-black/70">{office.detail}</div>
               <div className="mt-4 text-xs text-mg-blue font-semibold tracking-[0.18em] uppercase">
-                Schedule Meeting →
+                Enquire →
               </div>
             </div>
           ))}
@@ -128,10 +137,12 @@ export default function ContactPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center rounded-3xl border border-black/10 shadow-[0_18px_50px_rgba(0,0,0,0.15)] overflow-hidden bg-white">
             <div className="relative min-h-[320px]">
               <Image
-                src="/images/project-1.jpg"
+                src={siteImages.projects[0]}
                 alt="Commercial headquarters"
                 fill
                 className="object-cover"
+                sizes="(min-width: 1024px) 50vw, 100vw"
+                unoptimized
               />
               <div className="absolute inset-0 bg-black/40" />
             </div>

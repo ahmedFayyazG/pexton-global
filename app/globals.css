@@ -2,19 +2,20 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #111111;
+  --foreground: #0f172a;
 }
 
 @theme inline {
-  --font-sans: var(--font-poppins);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    Arial, "Noto Sans", "Liberation Sans", sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-mg-blue: #cc0f1a;
-  --color-mg-blue-2: #8f0a12;
-  --color-mg-deep: #111111;
-  --color-mg-footer: #111111;
+  --color-mg-blue: #f97316;
+  --color-mg-blue-2: #c2410c;
+  --color-mg-deep: #0b1f3a;
+  --color-mg-footer: #07162a;
   --shadow-mg-card: 0 0 0 1px rgba(0, 0, 0, 0.15);
-  --background-image-mg-strip: linear-gradient(90deg, #8f0a12 0%, #cc0f1a 100%);
+  --background-image-mg-strip: linear-gradient(90deg, #0b1f3a 0%, #f97316 100%);
 }
 
 html,

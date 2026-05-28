@@ -20,7 +20,7 @@ const data: T[] = [
   },
   {
     text:
-      "Watan Builders completed our mixed-use development with outstanding coordination across all stakeholders…",
+      "Pexton Global completed our mixed-use works with strong coordination, tidy site practice, and a great finish…",
     stars: 5,
     tag: "Mixed-Use",
   },
@@ -56,7 +56,7 @@ export default function Testimonials() {
                     “
                   </div>
                   <p className="relative text-sm leading-6">{t.text}</p>
-                  <div className="mt-6 text-red-200 tracking-widest">
+                  <div className="mt-6 text-orange-200 tracking-widest">
                     {"★".repeat(t.stars)}
                   </div>
 

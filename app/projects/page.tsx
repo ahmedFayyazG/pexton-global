@@ -3,6 +3,7 @@ import Footer from "@/components/sections/Footer";
 import SectionTitleCard from "@/components/ui/SectionTitleCard";
 import Image from "next/image";
 import Button from "@/components/ui/Button";
+import { siteImages } from "@/lib/siteImages";
 
 const projects = [
   {
@@ -47,11 +48,13 @@ export default function ProjectsPage() {
           <div className="relative overflow-hidden rounded-3xl border border-black/10 shadow-[0_18px_50px_rgba(0,0,0,0.25)] bg-black">
             <div className="absolute inset-0">
               <Image
-                src="/images/project-1.jpg"
+                src={siteImages.projects[0]}
                 alt="Commercial projects"
                 fill
                 className="object-cover"
                 priority
+                sizes="100vw"
+                unoptimized
               />
               <div className="absolute inset-0 bg-black/55" />
             </div>
@@ -86,10 +89,12 @@ export default function ProjectsPage() {
             >
               <div className="h-40 relative">
                 <Image
-                  src="/images/project-3.jpg"
+                  src={siteImages.projects[2]}
                   alt={project.title}
                   fill
                   className="object-cover"
+                  sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                  unoptimized
                 />
                 <div className="absolute inset-0 bg-black/40" />
                 <div className="absolute bottom-3 left-3 text-xs text-white/80 tracking-[0.18em] uppercase">
@@ -117,13 +122,20 @@ export default function ProjectsPage() {
           <div className="lg:col-span-7">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {[
-                "/images/project-2.jpg",
-                "/images/project-4.jpg",
-                "/images/project-5.jpg",
-                "/images/project-1.jpg",
+                siteImages.projects[1],
+                siteImages.projects[3],
+                siteImages.projects[4],
+                siteImages.projects[0],
               ].map((src) => (
                 <div key={src} className="relative h-48 rounded-2xl border border-black/10 shadow-[0_12px_30px_rgba(0,0,0,0.14)] overflow-hidden">
-                  <Image src={src} alt="Project detail" fill className="object-cover" />
+                  <Image
+                    src={src}
+                    alt="Project detail"
+                    fill
+                    sizes="(min-width: 640px) 50vw, 100vw"
+                    unoptimized
+                    className="object-cover"
+                  />
                 </div>
               ))}
             </div>
@@ -205,10 +217,12 @@ export default function ProjectsPage() {
             </div>
             <div className="relative min-h-[320px]">
               <Image
-                src="/images/project-2.jpg"
+                src={siteImages.projects[1]}
                 alt="Commercial partnership"
                 fill
                 className="object-cover"
+                sizes="(min-width: 1024px) 50vw, 100vw"
+                unoptimized
               />
               <div className="absolute inset-0 bg-black/35" />
             </div>

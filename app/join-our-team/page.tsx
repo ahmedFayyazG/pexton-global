@@ -3,6 +3,7 @@ import Footer from "@/components/sections/Footer";
 import SectionTitleCard from "@/components/ui/SectionTitleCard";
 import Image from "next/image";
 import Button from "@/components/ui/Button";
+import { siteImages } from "@/lib/siteImages";
 
 const jobs = [
   {
@@ -35,11 +36,13 @@ export default function JoinOurTeamPage() {
           <div className="relative overflow-hidden rounded-3xl border border-black/10 shadow-[0_18px_50px_rgba(0,0,0,0.25)] bg-black">
             <div className="absolute inset-0">
               <Image
-                src="/images/project-5.jpg"
-                alt="Join Watan Builders"
+                src={siteImages.projects[4]}
+                alt="Join Pexton Global"
                 fill
                 className="object-cover"
                 priority
+                sizes="100vw"
+                unoptimized
               />
               <div className="absolute inset-0 bg-black/55" />
             </div>
@@ -99,16 +102,23 @@ export default function JoinOurTeamPage() {
           <div className="lg:col-span-6">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {[
-                "/images/service-1.jpg",
-                "/images/service-2.jpg",
-                "/images/project-3.jpg",
-                "/images/project-4.jpg",
+                siteImages.services[0],
+                siteImages.services[1],
+                siteImages.projects[2],
+                siteImages.projects[3],
               ].map((src) => (
                 <div
                   key={src}
                   className="relative h-48 rounded-2xl border border-black/10 shadow-[0_12px_30px_rgba(0,0,0,0.14)] overflow-hidden"
                 >
-                  <Image src={src} alt="Watan team culture" fill className="object-cover" />
+                  <Image
+                    src={src}
+                    alt="Team culture"
+                    fill
+                    sizes="(min-width: 640px) 50vw, 100vw"
+                    unoptimized
+                    className="object-cover"
+                  />
                 </div>
               ))}
             </div>
@@ -187,10 +197,12 @@ export default function JoinOurTeamPage() {
             </div>
             <div className="relative min-h-[320px]">
               <Image
-                src="/images/project-1.jpg"
+                src={siteImages.projects[0]}
                 alt="Graduate pathway"
                 fill
                 className="object-cover"
+                sizes="(min-width: 1024px) 50vw, 100vw"
+                unoptimized
               />
               <div className="absolute inset-0 bg-black/35" />
             </div>

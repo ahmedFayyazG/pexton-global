@@ -1,14 +1,17 @@
 import Image from "next/image";
 import Button from "@/components/ui/Button";
+import { siteImages } from "@/lib/siteImages";
 
 export default function ContactSplit() {
   return (
     <section className="relative">
       <div className="relative h-[520px] lg:h-[460px]">
         <Image
-          src="/images/contact-bg.jpg"
+          src={siteImages.contact}
           alt="Contact background"
           fill
+          sizes="100vw"
+          unoptimized
           className="object-cover"
         />
         <div className="absolute inset-0 bg-black/55" />
@@ -51,11 +54,11 @@ export default function ContactSplit() {
               <div className="mt-6 space-y-3 text-sm">
                 <div className="flex items-center gap-3">
                   <span aria-hidden>✉</span>
-                  <span>info@watanbuilders.com</span>
+                  <span>info@pextonglobal.co.uk</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <span aria-hidden>☎</span>
-                  <span>07702 550485</span>
+                  <span aria-hidden>📍</span>
+                  <span>4 Moorton Park, Manchester, England, M19 2NH</span>
                 </div>
               </div>
 

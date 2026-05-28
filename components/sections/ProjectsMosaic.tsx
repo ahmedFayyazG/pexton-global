@@ -1,35 +1,36 @@
 import Image from "next/image";
 import SectionTitleCard from "@/components/ui/SectionTitleCard";
 import Button from "@/components/ui/Button";
+import { siteImages } from "@/lib/siteImages";
 
 const items = [
   {
     size: "big",
-    img: "/images/project-1.jpg",
+    img: siteImages.projects[0],
     tag: "Commercial Tower",
     title: "Flagship Corporate Headquarters",
   },
   {
     size: "small",
-    img: "/images/project-2.jpg",
+    img: siteImages.projects[1],
     tag: "Industrial",
     title: "Regional Logistics Hub",
   },
   {
     size: "small",
-    img: "/images/project-3.jpg",
+    img: siteImages.projects[2],
     tag: "Commercial",
     title: "City Center Office Campus",
   },
   {
     size: "small",
-    img: "/images/project-4.jpg",
+    img: siteImages.projects[3],
     tag: "Retail",
     title: "Metropolitan Retail Park",
   },
   {
     size: "small",
-    img: "/images/project-5.jpg",
+    img: siteImages.projects[4],
     tag: "Mixed-Use",
     title: "Waterfront Mixed-Use District",
   },
@@ -46,7 +47,14 @@ function Tile({
 }) {
   return (
     <div className="relative h-full w-full overflow-hidden">
-      <Image src={img} alt={title} fill className="object-cover" />
+      <Image
+        src={img}
+        alt={title}
+        fill
+        sizes="100vw"
+        unoptimized
+        className="object-cover"
+      />
       <div className="absolute inset-0 bg-black/25" />
       <div className="absolute inset-0 flex items-center justify-center text-center px-6">
         <div className="text-white">

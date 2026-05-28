@@ -3,37 +3,38 @@ import Footer from "@/components/sections/Footer";
 import SectionTitleCard from "@/components/ui/SectionTitleCard";
 import Image from "next/image";
 import Button from "@/components/ui/Button";
+import { siteImages } from "@/lib/siteImages";
 
 const services = [
   {
-    title: "Commercial Towers",
+    title: "Commercial Buildings",
     description:
-      "High-rise office and mixed-use towers with complex logistics, tight schedules, and premium finishes.",
+      "Construction of commercial buildings with practical planning, safe site execution, and reliable handover.",
   },
   {
-    title: "Industrial Facilities",
+    title: "Domestic Buildings",
     description:
-      "Large-scale plants, warehouses, and logistics hubs designed for efficiency, safety, and uptime.",
+      "Construction of domestic buildings with a focus on quality workmanship and tidy, respectful delivery.",
   },
   {
-    title: "Retail Developments",
+    title: "Completion & Finishing",
     description:
-      "Multi-tenant retail parks and flagship spaces delivered with phased handovers and minimal disruption.",
+      "Other building completion and finishing, including refurbishments, fit-outs, and final-stage works.",
   },
   {
-    title: "Infrastructure Works",
+    title: "Refurbishment",
     description:
-      "Civil and infrastructure programs with rigorous compliance, program controls, and stakeholder reporting.",
+      "Upgrades and refurbishments to improve space, performance, and aesthetics with minimal disruption.",
   },
   {
-    title: "Corporate Interiors",
+    title: "Fit-Outs",
     description:
-      "End-to-end fit-outs for corporate campuses, including MEP upgrades and technology integration.",
+      "Interior fit-outs and finishing packages tailored to your specification and programme.",
   },
   {
-    title: "Design-Build",
+    title: "Project Delivery",
     description:
-      "Integrated delivery from concept to commissioning, aligned to budget, scope, and performance targets.",
+      "Coordinated delivery from plan to handover with clear communication and accountable site management.",
   },
 ];
 
@@ -47,11 +48,13 @@ export default function ServicesPage() {
           <div className="relative overflow-hidden rounded-3xl border border-black/10 shadow-[0_18px_50px_rgba(0,0,0,0.25)] bg-black">
             <div className="absolute inset-0">
               <Image
-                src="/images/service-1.jpg"
+                src={siteImages.services[0]}
                 alt="Commercial construction services"
                 fill
                 className="object-cover"
                 priority
+                sizes="100vw"
+                unoptimized
               />
               <div className="absolute inset-0 bg-black/55" />
             </div>
@@ -63,9 +66,9 @@ export default function ServicesPage() {
                 Commercial Services
               </h1>
               <p className="mt-4 text-sm md:text-base text-white/80 max-w-2xl">
-                Watan Builders delivers large-scale commercial construction with
-                disciplined program controls, safety leadership, and dependable
-                handover milestones.
+                Pexton Global Limited delivers construction and finishing
+                services with safe practices, clear communication, and
+                dependable handover.
               </p>
               <div className="mt-6 flex flex-wrap gap-4 text-xs text-white/80">
                 <span className="border border-white/30 px-3 py-1">ISO 45001</span>
@@ -139,13 +142,20 @@ export default function ServicesPage() {
           <div className="lg:col-span-7">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {[
-                "/images/service-2.jpg",
-                "/images/service-3.jpg",
-                "/images/project-2.jpg",
-                "/images/project-4.jpg",
+                siteImages.services[1],
+                siteImages.services[2],
+                siteImages.projects[1],
+                siteImages.projects[3],
               ].map((src) => (
                 <div key={src} className="relative h-48 rounded-2xl border border-black/10 shadow-[0_12px_30px_rgba(0,0,0,0.14)] overflow-hidden">
-                  <Image src={src} alt="Commercial build" fill className="object-cover" />
+                  <Image
+                    src={src}
+                    alt="Construction work"
+                    fill
+                    sizes="(min-width: 640px) 50vw, 100vw"
+                    unoptimized
+                    className="object-cover"
+                  />
                 </div>
               ))}
             </div>
@@ -155,14 +165,14 @@ export default function ServicesPage() {
 
       <section className="pb-20">
         <SectionTitleCard
-          title="Why Watan Builders"
-          subtitle="Enterprise-grade delivery with transparent reporting, rigorous HSE, and collaborative project controls."
+          title="Why Pexton Global"
+          subtitle="Practical delivery with clear communication, safe working practices, and quality workmanship."
         />
         <div className="mx-auto max-w-6xl px-10 mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
           {[
-            "Integrated preconstruction and BIM coordination",
-            "Dedicated commercial and contracts management",
-            "Phase-based delivery with operational continuity",
+            "Clear quotations and straightforward project planning",
+            "Quality completion and finishing to specification",
+            "On-site coordination with tidy, safe working practices",
           ].map((item) => (
             <div
               key={item}
@@ -179,10 +189,12 @@ export default function ServicesPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center rounded-3xl border border-black/10 shadow-[0_18px_50px_rgba(0,0,0,0.15)] overflow-hidden bg-white">
             <div className="relative min-h-[320px]">
               <Image
-                src="/images/project-5.jpg"
+                src={siteImages.projects[4]}
                 alt="Strategic partnerships"
                 fill
                 className="object-cover"
+                sizes="(min-width: 1024px) 50vw, 100vw"
+                unoptimized
               />
               <div className="absolute inset-0 bg-black/45" />
             </div>

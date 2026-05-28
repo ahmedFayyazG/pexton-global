@@ -2,14 +2,9 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { siteImages } from "@/lib/siteImages";
 
-const slides = [
-  "/images/video-1.jpg",
-  "/images/video-2.jpg",
-  "/images/video-3.jpg",
-  "/images/video-1.jpg",
-  "/images/video-2.jpg",
-];
+const slides = siteImages.videos;
 
 export default function RecentVideos() {
   const [idx, setIdx] = useState(1);
@@ -30,7 +25,14 @@ export default function RecentVideos() {
       <div className="mx-auto max-w-7xl px-10 mt-10">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
           <div className="relative h-[240px] lg:h-[280px]">
-            <Image src={left} alt="Video thumbnail left" fill className="object-cover" />
+            <Image
+              src={left}
+              alt="Video thumbnail left"
+              fill
+              sizes="100vw"
+              unoptimized
+              className="object-cover"
+            />
             <button
               onClick={prev}
               className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-mg-blue text-white flex items-center justify-center"
@@ -41,7 +43,14 @@ export default function RecentVideos() {
           </div>
 
           <div className="relative h-[260px] lg:h-[320px]">
-            <Image src={center} alt="Video thumbnail center" fill className="object-cover" />
+            <Image
+              src={center}
+              alt="Video thumbnail center"
+              fill
+              sizes="100vw"
+              unoptimized
+              className="object-cover"
+            />
             <div className="absolute inset-0 flex items-center justify-center">
               <div className="w-14 h-14 rounded-full bg-mg-blue text-white flex items-center justify-center">
                 ▶
@@ -50,7 +59,14 @@ export default function RecentVideos() {
           </div>
 
           <div className="relative h-[240px] lg:h-[280px]">
-            <Image src={right} alt="Video thumbnail right" fill className="object-cover" />
+            <Image
+              src={right}
+              alt="Video thumbnail right"
+              fill
+              sizes="100vw"
+              unoptimized
+              className="object-cover"
+            />
             <button
               onClick={next}
               className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-mg-blue text-white flex items-center justify-center"
