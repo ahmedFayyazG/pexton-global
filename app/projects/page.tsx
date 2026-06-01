@@ -10,31 +10,37 @@ const projects = [
     title: "Flagship Corporate Headquarters",
     sector: "Commercial Tower",
     scope: "38 floors, 120,000 sqm",
+    image: siteImages.projects[0],
   },
   {
     title: "Regional Logistics Hub",
     sector: "Industrial Facility",
     scope: "85,000 sqm distribution campus",
+    image: siteImages.projects[4],
   },
   {
     title: "City Center Office Campus",
     sector: "Commercial",
     scope: "Corporate offices with hybrid facilities",
+    image: siteImages.projects[3],
   },
   {
     title: "Metropolitan Retail Park",
     sector: "Retail Development",
     scope: "Multi-tenant retail with phased handover",
+    image: siteImages.services[3],
   },
   {
     title: "Waterfront Mixed-Use District",
     sector: "Mixed-Use",
     scope: "Retail, office, and leisure campus",
+    image: siteImages.projects[1],
   },
   {
     title: "Data & Technology Campus",
     sector: "Infrastructure",
     scope: "Tier IV data facility and utilities",
+    image: siteImages.projects[5],
   },
 ];
 
@@ -89,7 +95,7 @@ export default function ProjectsPage() {
             >
               <div className="h-40 relative">
                 <Image
-                  src={siteImages.projects[2]}
+                  src={project.image}
                   alt={project.title}
                   fill
                   className="object-cover"

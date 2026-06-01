@@ -6,6 +6,36 @@ import Image from "next/image";
 import Button from "@/components/ui/Button";
 import { siteImages } from "@/lib/siteImages";
 
+const companyDetails = [
+  {
+    label: "Registered Office",
+    detail: "4 Moorton Park, Manchester, England, M19 2NH",
+  },
+  {
+    label: "Company Status",
+    detail: "Active private limited company, incorporated on 22 March 2023",
+  },
+  {
+    label: "Accounts",
+    detail:
+      "Last accounts made up to 31 March 2025. Next accounts made up to 31 March 2026, due by 31 December 2026.",
+  },
+  {
+    label: "Confirmation Statement",
+    detail:
+      "Last statement dated 2 April 2026. Next statement date 2 April 2027, due by 16 April 2027.",
+  },
+  {
+    label: "SIC 41201",
+    detail: "Construction of commercial buildings",
+  },
+  {
+    label: "SIC 41202 / 43390",
+    detail:
+      "Construction of domestic buildings; other building completion and finishing",
+  },
+];
+
 export default function ContactPage() {
   return (
     <main className="min-h-screen bg-white text-black">
@@ -107,25 +137,20 @@ export default function ContactPage() {
 
       <section className="py-16 bg-white">
         <SectionTitleCard
-          title="Registered Office"
-          subtitle="Company details for PEXTON GLOBAL LIMITED."
+          title="Company Details"
+          subtitle="Registered information for PEXTON GLOBAL LIMITED."
         />
-        <div className="mx-auto max-w-6xl px-10 mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
-          {[
-            { city: "Manchester", detail: "4 Moorton Park, Manchester, England, M19 2NH" },
-            { city: "Company No.", detail: "14748088 · Private limited company" },
-            { city: "Incorporated", detail: "22 March 2023 · Status: Active" },
-          ].map((office) => (
+        <div className="mx-auto max-w-6xl px-10 mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {companyDetails.map((item) => (
             <div
-              key={office.city}
+              key={item.label}
               className="rounded-2xl border border-black/10 bg-white shadow-[0_12px_30px_rgba(0,0,0,0.12)] p-6"
             >
               <div className="text-lg font-semibold text-black">
-                {office.city}
+                {item.label}
               </div>
-              <div className="mt-2 text-sm text-black/70">{office.detail}</div>
-              <div className="mt-4 text-xs text-mg-blue font-semibold tracking-[0.18em] uppercase">
-                Enquire →
+              <div className="mt-2 text-sm text-black/70 leading-6">
+                {item.detail}
               </div>
             </div>
           ))}

@@ -33,12 +33,12 @@ export default function Testimonials() {
   }, [active]);
 
   return (
-    <section className="bg-white py-16">
-      <div className="text-center text-[11px] tracking-[0.18em] text-black/50">
+    <section className="bg-[#F3F7F4] py-[100px]">
+      <div className="text-center text-sm font-bold tracking-[0.2em] text-[#1E88E5]">
         CLIENT TESTIMONIALS
       </div>
 
-      <div className="mx-auto max-w-7xl px-10 mt-10">
+      <div className="mx-auto mt-12 max-w-7xl px-6">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
           {ordered.map((t, idx) => {
             const isActive = idx === 1;
@@ -46,26 +46,26 @@ export default function Testimonials() {
               <div key={idx} className="text-center">
                 <div
                   className={[
-                    "relative px-8 py-10",
+                    "relative rounded-xl border border-[#EAEAEA] px-8 py-10 shadow-[0_18px_45px_rgba(15,91,53,0.08)]",
                     isActive
-                      ? "bg-mg-blue text-white"
-                      : "bg-zinc-200 text-black/50",
+                      ? "bg-white text-[#1F2933]"
+                      : "bg-white/70 text-[#6B7280]",
                   ].join(" ")}
                 >
-                  <div className="text-6xl leading-none opacity-20 absolute left-6 top-4">
+                  <div className="text-6xl leading-none text-[#1E88E5]/20 absolute left-6 top-4">
                     “
                   </div>
                   <p className="relative text-sm leading-6">{t.text}</p>
-                  <div className="mt-6 text-orange-200 tracking-widest">
+                  <div className="mt-6 text-[#FFC928] tracking-widest">
                     {"★".repeat(t.stars)}
                   </div>
 
                   {isActive ? (
-                    <div className="absolute left-1/2 -translate-x-1/2 -bottom-3 w-0 h-0 border-l-[12px] border-l-transparent border-r-[12px] border-r-transparent border-t-[12px] border-t-mg-blue" />
+                    <div className="absolute left-1/2 -translate-x-1/2 -bottom-3 w-0 h-0 border-l-[12px] border-l-transparent border-r-[12px] border-r-transparent border-t-[12px] border-t-white" />
                   ) : null}
                 </div>
 
-                <div className="mt-6 text-xs text-black/40">{t.tag}</div>
+                <div className="mt-6 text-xs font-semibold uppercase tracking-[0.18em] text-[#0F5B35]">{t.tag}</div>
               </div>
             );
           })}
@@ -73,14 +73,14 @@ export default function Testimonials() {
 
         <div className="mt-10 flex justify-center gap-3">
           <button
-            className="text-xs text-black/60 hover:text-black transition"
+            className="h-10 w-10 rounded-full border border-[#0F5B35]/20 text-[#0F5B35] transition hover:bg-[#0F5B35] hover:text-white"
             onClick={() => setActive((a) => (a + 2) % 3)}
             aria-label="Previous testimonial"
           >
             ←
           </button>
           <button
-            className="text-xs text-black/60 hover:text-black transition"
+            className="h-10 w-10 rounded-full border border-[#0F5B35]/20 text-[#0F5B35] transition hover:bg-[#0F5B35] hover:text-white"
             onClick={() => setActive((a) => (a + 1) % 3)}
             aria-label="Next testimonial"
           >
@@ -89,7 +89,7 @@ export default function Testimonials() {
         </div>
 
         <div className="mt-10 flex justify-center">
-          <Button variant="dark" className="px-6 bg-black/80">
+          <Button variant="secondary" className="px-6">
             View All Reviews <span aria-hidden>→</span>
           </Button>
         </div>

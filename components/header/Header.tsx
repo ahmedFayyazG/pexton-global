@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import MobileMenu from "./MobileMenu";
@@ -35,46 +35,49 @@ function MenuIcon() {
 
 export default function Header() {
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 4);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   return (
     <>
-      <header
-        className={[
-          "fixed top-0 left-0 right-0 z-50",
-          "h-[100px]",
-          scrolled ? "bg-black/40 backdrop-blur" : "bg-black/25",
-        ].join(" ")}
-      >
-        <div className="h-full px-8 flex items-center justify-between">
-          <div className="flex items-center">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-white shadow-[0_10px_35px_rgba(15,91,53,0.12)]">
+        <div className="hidden md:block border-b border-[#EAEAEA] bg-white">
+          <div className="mx-auto flex h-12 max-w-7xl items-center justify-between px-6 text-xs font-medium text-[#6B7280]">
+            <div className="flex items-center gap-6">
+              <span>+161 515 7207</span>
+              <span>contact@eco-base.co.uk</span>
+              <span>Monday - Saturday: 8:00am - 6:00pm</span>
+            </div>
+            <Link
+              href="/contact"
+              className="rounded-md bg-[#FFC928] px-4 py-2 font-semibold text-[#0B3D25] transition hover:bg-[#F5B820]"
+            >
+              Contact Us
+            </Link>
+          </div>
+        </div>
+
+        <div className="bg-[#0F5B35]">
+          <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
+            <Link href="/" className="flex items-center">
             <Image
               src="/images/prexton.png"
               alt="Pexton Global logo"
-              width={50}
-              height={90}
-              className="h-[90px] w-auto"
+              width={72}
+              height={72}
+              className="h-16 w-auto"
               priority
             />
-          </div>
+            </Link>
 
-          <div className="flex items-center gap-6 text-white">
-            <nav className="hidden lg:flex items-center gap-5 text-[11px] tracking-widest">
+            <div className="flex items-center gap-5 text-white">
+            <nav className="hidden lg:flex items-center gap-7 text-[12px] font-semibold tracking-[0.08em]">
               {nav.map((n, i) => (
                 <Link
                   key={n.label}
                   href={n.href}
                   className={[
-                    "relative opacity-95 hover:opacity-100 transition",
+                    "relative text-white/90 transition hover:text-[#FFC928]",
                     i === 0
-                      ? "after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-8 after:bg-mg-blue"
+                      ? "after:absolute after:left-0 after:-bottom-2 after:h-[2px] after:w-8 after:bg-[#FFC928]"
                       : "",
                   ].join(" ")}
                 >
@@ -83,19 +86,14 @@ export default function Header() {
               ))}
             </nav>
 
-            <div className="hidden lg:flex items-center gap-3 text-white/90 text-sm">
-              <span aria-hidden>f</span>
-              <span aria-hidden>◎</span>
-              <span aria-hidden>♪</span>
-            </div>
-
             <button
               aria-label="Open menu"
               onClick={() => setOpen(true)}
-              className="inline-flex items-center justify-center w-10 h-10 text-white/90 hover:text-white transition"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-white/20 text-white transition hover:border-[#FFC928] hover:text-[#FFC928]"
             >
               <MenuIcon />
             </button>
+            </div>
           </div>
         </div>
       </header>

@@ -37,13 +37,13 @@ export default function MobileMenu({
       <div
         className={[
           "absolute inset-0 bg-black/0 transition-opacity duration-200",
-          open ? "opacity-100 bg-black/15" : "opacity-0",
+          open ? "opacity-100 bg-[#0B3D25]/30" : "opacity-0",
         ].join(" ")}
         onClick={onClose}
       />
       <aside
         className={[
-          "absolute top-0 right-0 h-full w-[420px] max-w-[80vw] bg-white",
+          "absolute top-0 right-0 h-full w-[420px] max-w-[86vw] bg-white shadow-[0_30px_80px_rgba(11,61,37,0.28)]",
           "transition-transform duration-300 ease-out",
           open ? "translate-x-0" : "translate-x-full",
         ].join(" ")}
@@ -51,13 +51,16 @@ export default function MobileMenu({
         <button
           onClick={onClose}
           aria-label="Close menu"
-          className="absolute -left-6 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black text-white flex items-center justify-center"
+          className="absolute -left-6 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-[#0F5B35] text-white shadow-lg"
         >
           <CloseIcon />
         </button>
 
         <div className="p-12">
-          <nav className="space-y-3 text-sm">
+          <div className="mb-8 text-xs font-semibold uppercase tracking-[0.18em] text-[#1E88E5]">
+            Pexton Global
+          </div>
+          <nav className="space-y-4 text-base">
             {[
               { label: "Home", href: "/" },
               { label: "Services", href: "/services" },
@@ -69,10 +72,10 @@ export default function MobileMenu({
                 key={t.label}
                 href={t.href}
                 className={[
-                  "block font-medium",
+                  "block font-semibold transition hover:text-[#0F5B35]",
                   idx === 0
-                    ? "text-mg-blue underline underline-offset-4"
-                    : "text-black",
+                    ? "text-[#0F5B35] underline decoration-[#FFC928] decoration-2 underline-offset-8"
+                    : "text-[#1F2933]",
                 ].join(" ")}
               >
                 {t.label}
@@ -80,11 +83,10 @@ export default function MobileMenu({
             ))}
           </nav>
 
-          <div className="mt-10 flex items-center gap-4 text-black/80">
-            <span aria-hidden>f</span>
-            <span aria-hidden>◎</span>
-            <span aria-hidden>◌</span>
-            <span aria-hidden>♪</span>
+          <div className="mt-10 rounded-xl border border-[#EAEAEA] bg-[#F8FAFC] p-5 text-sm leading-6 text-[#6B7280]">
+            <div>contact@eco-base.co.uk</div>
+            <div>+161 515 7207</div>
+            <div>116 Cleveland Rd, Manchester M8 4QY</div>
           </div>
         </div>
       </aside>

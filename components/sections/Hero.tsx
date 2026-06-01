@@ -1,11 +1,12 @@
 import Image from "next/image";
 import Button from "@/components/ui/Button";
+import { siteImages } from "@/lib/siteImages";
 
-const heroBg = "/images/hero-unsplash.jpg";
+const heroBg = siteImages.hero;
 
 export default function Hero() {
   return (
-    <section id="top" className="relative min-h-[760px] pt-[100px]">
+    <section id="top" className="relative min-h-[75vh] pt-[128px]">
       <Image
         src={heroBg}
         alt="Pexton Global hero background"
@@ -14,44 +15,41 @@ export default function Hero() {
         sizes="100vw"
         className="object-cover"
       />
-      <div className="absolute inset-0 bg-black/35" />
+      <div className="absolute inset-0 bg-[rgba(5,20,15,0.65)]" />
 
-      <div className="absolute left-6 top-1/2 -translate-y-1/2 hidden md:flex flex-col gap-4">
-        {["f", "◎", "♪", "☎"].map((t) => (
-          <div
-            key={t}
-            className="w-10 h-10 rounded-full bg-black/35 border border-white/20 text-white flex items-center justify-center"
-          >
-            {t}
+      <div className="relative z-10 mx-auto flex min-h-[calc(75vh-128px)] max-w-7xl items-center px-6 py-20">
+        <div className="max-w-3xl">
+          <div className="text-sm font-semibold tracking-[0.22em] text-[#FFC928] uppercase">
+            Commercial, Domestic, & Finishing Works
           </div>
-        ))}
-      </div>
-
-      <div className="relative z-10 px-10 lg:px-16">
-        <div className="max-w-3xl pt-32">
-          <div className="text-white/80 text-[11px] tracking-[0.18em] uppercase">
-            — COMMERCIAL, DOMESTIC, & FINISHING WORKS
-          </div>
-          <h1 className="mt-4 text-white text-6xl font-thin leading-[1.05]">
-            Pexton Global
+          <h1 className="mt-5 text-[38px] font-extrabold leading-[1.04] text-white md:text-[56px] lg:text-[72px]">
+            Where Vision <br />
+            <span className="text-[#FFC928]">Meets Precision</span>
           </h1>
-          <p className="mt-3 text-white/90 text-sm">
-            Construction, completion, and finishing services across the UK
+          <p className="mt-6 max-w-2xl text-base leading-8 text-white/85 md:text-lg">
+            Pexton Global Limited provides construction, completion, and
+            finishing services across the UK with reliable planning, skilled
+            workmanship, and clear delivery from start to handover.
           </p>
 
-          <div className="mt-7 flex flex-wrap gap-4">
+          <div className="mt-9 flex flex-wrap gap-4">
             <Button>
-              Call Us <span aria-hidden>→</span>
+              Contact Us <span aria-hidden>→</span>
             </Button>
-            <Button className="bg-mg-blue-2 hover:brightness-95">
-              Request a Free Quote <span aria-hidden>→</span>
+            <Button
+              variant="outline"
+              className="border-white text-white hover:border-white hover:bg-white hover:text-[#0B3D25]"
+            >
+              Our Work <span aria-hidden>→</span>
             </Button>
           </div>
 
-          <div className="mt-8 text-white/90">
-            <div className="text-xs text-white/70 tracking-[0.2em] uppercase">
-              Safety & Quality Certified
-            </div>
+          <div className="mt-10 grid max-w-xl grid-cols-3 gap-4 text-white">
+            {["Active Company", "UK Projects", "Safe Delivery"].map((item) => (
+              <div key={item} className="border-l-2 border-[#FFC928] pl-4 text-sm font-semibold">
+                {item}
+              </div>
+            ))}
           </div>
         </div>
       </div>

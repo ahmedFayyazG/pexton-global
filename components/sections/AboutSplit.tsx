@@ -4,10 +4,10 @@ import { siteImages } from "@/lib/siteImages";
 
 export default function AboutSplit() {
   return (
-    <section className="bg-white">
-      <div className="mx-auto max-w-7xl px-10 pb-16">
-        <div className="grid grid-cols-1 lg:grid-cols-2 min-h-[520px]">
-          <div className="relative min-h-[420px]">
+    <section className="bg-[#F8FAFC] py-[100px]">
+      <div className="mx-auto max-w-7xl px-6">
+        <div className="grid grid-cols-1 overflow-hidden rounded-xl border border-[#EAEAEA] bg-white shadow-[0_24px_70px_rgba(15,91,53,0.12)] lg:grid-cols-2">
+          <div className="relative min-h-[460px] overflow-hidden">
             <Image
               src={siteImages.about}
               alt="About image"
@@ -16,20 +16,21 @@ export default function AboutSplit() {
               unoptimized
               className="object-cover"
             />
-            <div className="absolute bottom-6 left-6 text-white/90 italic text-sm">
+            <div className="absolute inset-0 bg-[#0B3D25]/20" />
+            <div className="absolute bottom-6 left-6 rounded-lg bg-white/95 px-4 py-3 text-sm font-semibold text-[#0B3D25] shadow-lg">
               Commercial HQ Build
             </div>
           </div>
 
-          <div className="bg-mg-deep text-white px-10 py-12">
-            <div className="text-[11px] uppercase tracking-[0.18em] text-white/70">
-              — UK CONSTRUCTION & BUILDING SERVICES
+          <div className="bg-[#0B3D25] px-8 py-12 text-white md:px-12">
+            <div className="text-sm font-bold uppercase tracking-[0.2em] text-[#FFC928]">
+              UK Construction & Building Services
             </div>
-            <h2 className="mt-4 text-4xl font-semibold leading-tight">
+            <h2 className="mt-5 text-4xl font-extrabold leading-tight md:text-5xl">
               About Pexton <br /> Global
             </h2>
 
-            <div className="mt-5 space-y-4 text-sm text-white/80 leading-6">
+            <div className="mt-6 space-y-4 text-sm leading-7 text-white/80">
               <p>
                 PEXTON GLOBAL LIMITED is an active private limited company
                 incorporated on 22 March 2023. We deliver construction services
@@ -55,7 +56,7 @@ export default function AboutSplit() {
               <Button>
                 Call Us <span aria-hidden>→</span>
               </Button>
-              <Button className="bg-mg-blue-2 hover:brightness-95">
+              <Button variant="outline" className="border-white text-white hover:bg-white hover:text-[#0B3D25]">
                 Request a Free Quote <span aria-hidden>→</span>
               </Button>
             </div>

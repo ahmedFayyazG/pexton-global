@@ -57,9 +57,9 @@ function FileIcon() {
 }
 
 const items = [
-  { icon: StarIcon, title: "40+ Years of Delivery" },
-  { icon: BadgeIcon, title: "Tier-1 Safety Standards" },
-  { icon: FileIcon, title: "Design-Build Capability" },
+  { icon: StarIcon, title: "Commercial & Domestic Builds" },
+  { icon: BadgeIcon, title: "Safe Site Practice" },
+  { icon: FileIcon, title: "Completion & Finishing" },
 ];
 
 export default function FeatureStrip() {
@@ -79,8 +79,8 @@ export default function FeatureStrip() {
                     : "md:px-10",
                 ].join(" ")}
               >
-                <Icon />
-                <div className="text-sm font-medium">{it.title}</div>
+                <div className="text-[#FFC928]"><Icon /></div>
+                <div className="text-sm font-semibold">{it.title}</div>
               </div>
             );
           })}

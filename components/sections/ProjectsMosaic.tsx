@@ -46,20 +46,20 @@ function Tile({
   title: string;
 }) {
   return (
-    <div className="relative h-full w-full overflow-hidden">
+    <div className="group relative h-full w-full overflow-hidden rounded-xl border border-white/10">
       <Image
         src={img}
         alt={title}
         fill
         sizes="100vw"
         unoptimized
-        className="object-cover"
+        className="object-cover transition duration-500 group-hover:scale-105"
       />
-      <div className="absolute inset-0 bg-black/25" />
-      <div className="absolute inset-0 flex items-center justify-center text-center px-6">
+      <div className="absolute inset-0 bg-[#0B3D25]/45 transition group-hover:bg-[#0B3D25]/65" />
+      <div className="absolute inset-0 flex items-end px-6 py-7">
         <div className="text-white">
-          <div className="text-xs opacity-90">{tag}</div>
-          <div className="mt-1 text-xl font-semibold leading-tight">
+          <div className="text-xs font-bold uppercase tracking-[0.18em] text-[#FFC928]">{tag}</div>
+          <div className="mt-2 text-2xl font-extrabold leading-tight">
             {title}
           </div>
         </div>
@@ -70,16 +70,16 @@ function Tile({
 
 export default function ProjectsMosaic() {
   return (
-    <section className="bg-white">
-      <div className="py-16">
+    <section className="bg-white py-[100px]">
+      <div>
         <SectionTitleCard
           title="Our Projects"
           subtitle="Take a closer look at our portfolio"
         />
       </div>
 
-      <div className="mx-auto max-w-7xl px-10">
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-0">
+      <div className="mx-auto mt-14 max-w-7xl px-6">
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
           <div className="lg:col-span-2 h-[420px] lg:h-[520px]">
             <Tile
               img={items[0].img}
@@ -87,7 +87,7 @@ export default function ProjectsMosaic() {
               title={items[0].title}
             />
           </div>
-          <div className="grid grid-cols-2 grid-rows-2 h-[420px] lg:h-[520px]">
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-rows-2 h-auto lg:h-[520px]">
             {items.slice(1).map((it) => (
               <div key={it.title} className="h-full">
                 <Tile img={it.img} tag={it.tag} title={it.title} />
@@ -96,7 +96,7 @@ export default function ProjectsMosaic() {
           </div>
         </div>
 
-        <div className="py-10 flex justify-center">
+        <div className="pt-10 flex justify-center">
           <Button className="px-6">
             All Projects <span aria-hidden>→</span>
           </Button>

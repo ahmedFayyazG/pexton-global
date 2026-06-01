@@ -17,14 +17,14 @@ export default function RecentVideos() {
   const right = slides[(idx + 1) % slides.length];
 
   return (
-    <section className="bg-white py-16">
-      <h2 className="text-center text-3xl font-semibold">
+    <section className="bg-white py-[100px]">
+      <h2 className="text-center text-4xl font-extrabold text-[#0B3D25]">
         Recent Project Videos
       </h2>
 
-      <div className="mx-auto max-w-7xl px-10 mt-10">
+      <div className="mx-auto mt-12 max-w-7xl px-6">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
-          <div className="relative h-[240px] lg:h-[280px]">
+          <div className="relative h-[240px] overflow-hidden rounded-xl border border-[#EAEAEA] shadow-[0_18px_45px_rgba(15,91,53,0.08)] lg:h-[280px]">
             <Image
               src={left}
               alt="Video thumbnail left"
@@ -35,14 +35,14 @@ export default function RecentVideos() {
             />
             <button
               onClick={prev}
-              className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-mg-blue text-white flex items-center justify-center"
+              className="absolute left-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-[#FFC928] text-[#0B3D25]"
               aria-label="Previous video"
             >
               ‹
             </button>
           </div>
 
-          <div className="relative h-[260px] lg:h-[320px]">
+          <div className="relative h-[260px] overflow-hidden rounded-xl border border-[#EAEAEA] shadow-[0_22px_55px_rgba(15,91,53,0.12)] lg:h-[320px]">
             <Image
               src={center}
               alt="Video thumbnail center"
@@ -52,13 +52,13 @@ export default function RecentVideos() {
               className="object-cover"
             />
             <div className="absolute inset-0 flex items-center justify-center">
-              <div className="w-14 h-14 rounded-full bg-mg-blue text-white flex items-center justify-center">
+              <div className="w-14 h-14 rounded-full bg-[#FFC928] text-[#0B3D25] flex items-center justify-center">
                 ▶
               </div>
             </div>
           </div>
 
-          <div className="relative h-[240px] lg:h-[280px]">
+          <div className="relative h-[240px] overflow-hidden rounded-xl border border-[#EAEAEA] shadow-[0_18px_45px_rgba(15,91,53,0.08)] lg:h-[280px]">
             <Image
               src={right}
               alt="Video thumbnail right"
@@ -69,7 +69,7 @@ export default function RecentVideos() {
             />
             <button
               onClick={next}
-              className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-mg-blue text-white flex items-center justify-center"
+              className="absolute right-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-[#FFC928] text-[#0B3D25]"
               aria-label="Next video"
             >
               ›
@@ -87,8 +87,8 @@ export default function RecentVideos() {
                 className={[
                   "w-2 h-2 rounded-full border",
                   active
-                    ? "bg-mg-blue border-mg-blue"
-                    : "bg-transparent border-black/20",
+                    ? "bg-[#0F5B35] border-[#0F5B35]"
+                    : "bg-transparent border-[#0F5B35]/20",
                 ].join(" ")}
                 aria-label={`Go to slide ${i + 1}`}
               />

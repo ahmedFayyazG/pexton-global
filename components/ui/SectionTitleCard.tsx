@@ -12,14 +12,19 @@ export default function SectionTitleCard({
   return (
     <div
       className={cn(
-        "mx-auto w-[520px] max-w-[calc(100%-2rem)] border-2 border-black/70 bg-white shadow-mg-card",
+        "mx-auto w-[680px] max-w-[calc(100%-2rem)] text-center",
         className
       )}
     >
-      <div className="px-10 py-7 text-center">
-        <h2 className="text-3xl font-semibold tracking-tight">{title}</h2>
+      <div className="px-4">
+        <div className="mx-auto mb-4 h-1 w-16 rounded-full bg-[#FFC928]" />
+        <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight text-[#0B3D25]">
+          {title}
+        </h2>
         {subtitle ? (
-          <p className="mt-2 text-sm text-black/70">{subtitle}</p>
+          <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-[#6B7280]">
+            {subtitle}
+          </p>
         ) : null}
       </div>
     </div>

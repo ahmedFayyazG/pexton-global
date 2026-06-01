@@ -14,8 +14,8 @@ export default function QuoteCta() {
   }, [sqm]);
 
   return (
-    <section className="relative">
-      <div className="relative h-[560px]">
+    <section className="relative bg-[#FFC928] py-[100px]">
+      <div className="relative mx-auto max-w-7xl overflow-hidden rounded-xl">
         <Image
           src={siteImages.quote}
           alt="Quote background"
@@ -24,47 +24,47 @@ export default function QuoteCta() {
           unoptimized
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-mg-deep/75" />
+        <div className="absolute inset-0 bg-[#0B3D25]/78" />
 
-        <div className="relative z-10 mx-auto max-w-7xl px-10 h-full flex items-center">
+        <div className="relative z-10 px-6 py-12 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 w-full items-center">
             <div className="text-white max-w-xl">
-              <h2 className="text-4xl font-semibold leading-tight">
-                Ready To Start Building? - Get Your Commercial Quote Today!
+              <h2 className="text-4xl font-extrabold leading-tight md:text-5xl">
+                Get In Touch: +161 515 7207
               </h2>
-              <p className="mt-3 text-sm text-white/80">
+              <p className="mt-5 text-base leading-7 text-white/80">
                 Submit your project details for a tailored commercial estimate
                 aligned to scope, schedule, and compliance requirements.
               </p>
-              <p className="mt-4 text-sm text-white/80">
+              <p className="mt-4 text-base leading-7 text-white/80">
                 From headquarters and retail campuses to industrial facilities,
                 Pexton Global delivers with precision and care.
               </p>
-              <div className="mt-6 text-[11px] tracking-[0.18em] text-white/70 uppercase">
-                — LET&apos;S MAKE IT HAPPEN.
+              <div className="mt-6 text-sm font-bold tracking-[0.2em] text-[#FFC928] uppercase">
+                Let&apos;s Make It Happen.
               </div>
 
               <div className="mt-8 flex flex-wrap gap-4">
                 <Button>
                   Call Us <span aria-hidden>→</span>
                 </Button>
-                <Button className="bg-mg-blue-2 hover:brightness-95">
+                <Button variant="outline" className="border-white text-white hover:bg-white hover:text-[#0B3D25]">
                   Request a Free Quote <span aria-hidden>→</span>
                 </Button>
               </div>
             </div>
 
-            <div className="bg-white border-2 border-black/70 shadow-mg-card p-8 max-w-[560px]">
-              <h3 className="text-3xl font-semibold">Quote Form</h3>
+            <div className="max-w-[560px] rounded-xl border border-[#EAEAEA] bg-white p-8 shadow-mg-card">
+              <h3 className="text-3xl font-extrabold text-[#0B3D25]">Quote Form</h3>
 
-              <div className="mt-4 space-y-3">
-                <input className="w-full h-9 bg-gray-100 px-3 text-sm" placeholder="Name" />
+              <div className="mt-6 space-y-4">
+                <input className="h-14 w-full rounded-lg border border-[#EAEAEA] bg-[#F8FAFC] px-4 text-sm outline-none transition focus:border-[#1E88E5] focus:ring-2 focus:ring-[#1E88E5]/20" placeholder="Name" />
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  <input className="w-full h-9 bg-gray-100 px-3 text-sm" placeholder="Email Address" />
-                  <input className="w-full h-9 bg-gray-100 px-3 text-sm" placeholder="Phone Number" />
+                  <input className="h-14 w-full rounded-lg border border-[#EAEAEA] bg-[#F8FAFC] px-4 text-sm outline-none transition focus:border-[#1E88E5] focus:ring-2 focus:ring-[#1E88E5]/20" placeholder="Email Address" />
+                  <input className="h-14 w-full rounded-lg border border-[#EAEAEA] bg-[#F8FAFC] px-4 text-sm outline-none transition focus:border-[#1E88E5] focus:ring-2 focus:ring-[#1E88E5]/20" placeholder="Phone Number" />
                 </div>
                 <input
-                  className="w-full h-9 bg-gray-100 px-3 text-sm"
+                  className="h-14 w-full rounded-lg border border-[#EAEAEA] bg-[#F8FAFC] px-4 text-sm outline-none transition focus:border-[#1E88E5] focus:ring-2 focus:ring-[#1E88E5]/20"
                   placeholder="Square Metres"
                   value={sqm ? String(sqm) : ""}
                   onChange={(e) => setSqm(Number(e.target.value || 0))}
@@ -77,11 +77,11 @@ export default function QuoteCta() {
                 </div>
 
                 <div className="pt-2">
-                  <div className="text-sm font-semibold">Quoted Minimum Cost (£)</div>
-                  <div className="text-sm text-black/70">{quotedMin}</div>
+                  <div className="text-sm font-semibold text-[#0B3D25]">Quoted Minimum Cost (£)</div>
+                  <div className="text-lg font-bold text-[#1E88E5]">{quotedMin}</div>
                 </div>
 
-                <Button className="h-10 px-6 text-xs">Submit</Button>
+                <Button>Submit</Button>
               </div>
             </div>
           </div>

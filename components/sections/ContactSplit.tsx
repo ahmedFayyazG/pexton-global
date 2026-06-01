@@ -4,8 +4,8 @@ import { siteImages } from "@/lib/siteImages";
 
 export default function ContactSplit() {
   return (
-    <section className="relative">
-      <div className="relative h-[520px] lg:h-[460px]">
+    <section className="relative bg-[#F3F7F4] py-[100px]">
+      <div className="relative mx-auto max-w-7xl overflow-hidden rounded-xl px-0 shadow-[0_24px_70px_rgba(15,91,53,0.14)] lg:min-h-[520px]">
         <Image
           src={siteImages.contact}
           alt="Contact background"
@@ -14,58 +14,59 @@ export default function ContactSplit() {
           unoptimized
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-black/55" />
+        <div className="absolute inset-0 bg-[#0B3D25]/70" />
 
-        <div className="relative z-10 mx-auto max-w-7xl px-10 h-full flex items-center">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 w-full">
-            <div className="bg-white border-2 border-black/70 shadow-mg-card p-8 max-w-[520px]">
-              <h3 className="text-4xl font-semibold">Contact Us</h3>
-              <div className="mt-4 space-y-3">
+        <div className="relative z-10 px-6 py-12 lg:px-12">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-2">
+            <div className="max-w-[560px] rounded-xl border border-[#EAEAEA] bg-white p-8 shadow-mg-card">
+              <h3 className="text-4xl font-extrabold text-[#0B3D25]">Contact Us</h3>
+              <div className="mt-6 space-y-4">
                 <input
-                  className="w-full h-9 bg-gray-100 px-3 text-sm"
+                  className="h-14 w-full rounded-lg border border-[#EAEAEA] bg-[#F8FAFC] px-4 text-sm outline-none transition focus:border-[#1E88E5] focus:ring-2 focus:ring-[#1E88E5]/20"
                   placeholder="Name"
                 />
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <input
-                    className="w-full h-9 bg-gray-100 px-3 text-sm"
+                    className="h-14 w-full rounded-lg border border-[#EAEAEA] bg-[#F8FAFC] px-4 text-sm outline-none transition focus:border-[#1E88E5] focus:ring-2 focus:ring-[#1E88E5]/20"
                     placeholder="Email Address"
                   />
                   <input
-                    className="w-full h-9 bg-gray-100 px-3 text-sm"
+                    className="h-14 w-full rounded-lg border border-[#EAEAEA] bg-[#F8FAFC] px-4 text-sm outline-none transition focus:border-[#1E88E5] focus:ring-2 focus:ring-[#1E88E5]/20"
                     placeholder="Phone Number"
                   />
                 </div>
                 <textarea
-                  className="w-full h-28 bg-gray-100 px-3 py-2 text-sm resize-none"
+                  className="h-32 w-full resize-none rounded-lg border border-[#EAEAEA] bg-[#F8FAFC] px-4 py-3 text-sm outline-none transition focus:border-[#1E88E5] focus:ring-2 focus:ring-[#1E88E5]/20"
                   placeholder="Message"
                 />
-                <Button className="h-10 px-6 text-xs">Submit</Button>
+                <Button>Submit</Button>
               </div>
             </div>
 
-            <div className="text-white max-w-xl self-center">
-              <h3 className="text-4xl font-semibold">Get In Touch With Us</h3>
-              <p className="mt-2 text-sm text-white/80">
+            <div className="max-w-xl self-center text-white">
+              <div className="text-sm font-bold uppercase tracking-[0.2em] text-[#FFC928]">
+                Get In Touch
+              </div>
+              <h3 className="mt-4 text-4xl font-extrabold">Get In Touch With Us</h3>
+              <p className="mt-4 text-base leading-7 text-white/80">
                 Talk to our commercial delivery team about procurement routes,
                 preconstruction planning, and build programs tailored to your
                 project scope.
               </p>
 
-              <div className="mt-6 space-y-3 text-sm">
+              <div className="mt-8 space-y-4 text-sm">
                 <div className="flex items-center gap-3">
-                  <span aria-hidden>✉</span>
-                  <span>info@pextonglobal.co.uk</span>
+                  <span className="text-[#FFC928]" aria-hidden>✉</span>
+                  <span>contact@eco-base.co.uk</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <span aria-hidden>📍</span>
-                  <span>4 Moorton Park, Manchester, England, M19 2NH</span>
+                  <span className="text-[#FFC928]" aria-hidden>📍</span>
+                  <span>116 Cleveland Rd, Manchester M8 4QY</span>
                 </div>
-              </div>
-
-              <div className="mt-8 flex items-center gap-5 text-lg text-white/90">
-                <span aria-hidden>f</span>
-                <span aria-hidden>◎</span>
-                <span aria-hidden>♪</span>
+                <div className="flex items-center gap-3">
+                  <span className="text-[#FFC928]" aria-hidden>☎</span>
+                  <span>+161 515 7207</span>
+                </div>
               </div>
             </div>
           </div>
