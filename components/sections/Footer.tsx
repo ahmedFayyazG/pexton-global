@@ -45,10 +45,10 @@ export default function Footer() {
               <div>PEXTON GLOBAL LIMITED</div>
               <div>Company No. 14748088 · Private limited company</div>
               <div>Status: Active · Incorporated 22 March 2023</div>
-              <div>Address: 116 Cleveland Rd, Manchester M8 4QY</div>
-              <div>Phone: +161 515 7207</div>
+              <div>Registered office: 4 Moorton Park, Manchester, England, M19 2NH</div>
+              <div>Phone: +44 161 515 7207</div>
               <div>SIC: 41201, 41202, 43390</div>
-              <div>✉ contact@eco-base.co.uk</div>
+              <div>✉ info@pextonglobal.co.uk</div>
             </div>
           </div>
         </div>

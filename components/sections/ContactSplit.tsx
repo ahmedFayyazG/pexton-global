@@ -57,15 +57,15 @@ export default function ContactSplit() {
               <div className="mt-8 space-y-4 text-sm">
                 <div className="flex items-center gap-3">
                   <span className="text-[#FFC928]" aria-hidden>✉</span>
-                  <span>contact@eco-base.co.uk</span>
+                  <span>info@pextonglobal.co.uk</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <span className="text-[#FFC928]" aria-hidden>📍</span>
-                  <span>116 Cleveland Rd, Manchester M8 4QY</span>
+                  <span>4 Moorton Park, Manchester, England, M19 2NH</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <span className="text-[#FFC928]" aria-hidden>☎</span>
-                  <span>+161 515 7207</span>
+                  <span>+44 161 515 7207</span>
                 </div>
               </div>
             </div>

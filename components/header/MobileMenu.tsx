@@ -84,9 +84,9 @@ export default function MobileMenu({
           </nav>
 
           <div className="mt-10 rounded-xl border border-[#EAEAEA] bg-[#F8FAFC] p-5 text-sm leading-6 text-[#6B7280]">
-            <div>contact@eco-base.co.uk</div>
-            <div>+161 515 7207</div>
-            <div>116 Cleveland Rd, Manchester M8 4QY</div>
+            <div>info@pextonglobal.co.uk</div>
+            <div>+44 161 515 7207</div>
+            <div>4 Moorton Park, Manchester, England, M19 2NH</div>
           </div>
         </div>
       </aside>

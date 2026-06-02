@@ -30,7 +30,7 @@ export default function QuoteCta() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 w-full items-center">
             <div className="text-white max-w-xl">
               <h2 className="text-4xl font-extrabold leading-tight md:text-5xl">
-                Get In Touch: +161 515 7207
+                Get In Touch: +44 161 515 7207
               </h2>
               <p className="mt-5 text-base leading-7 text-white/80">
                 Submit your project details for a tailored commercial estimate

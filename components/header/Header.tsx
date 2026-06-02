@@ -42,8 +42,8 @@ export default function Header() {
         <div className="hidden md:block border-b border-[#EAEAEA] bg-white">
           <div className="mx-auto flex h-12 max-w-7xl items-center justify-between px-6 text-xs font-medium text-[#6B7280]">
             <div className="flex items-center gap-6">
-              <span>+161 515 7207</span>
-              <span>contact@eco-base.co.uk</span>
+              <span>+44 161 515 7207</span>
+              <span>info@pextonglobal.co.uk</span>
               <span>Monday - Saturday: 8:00am - 6:00pm</span>
             </div>
             <Link
